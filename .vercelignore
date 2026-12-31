@@ -1,5 +1,0 @@
-backend/
-huggingface-space/
-node_modules/
-.env*
-*.gguf
