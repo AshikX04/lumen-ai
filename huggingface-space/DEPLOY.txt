@@ -1,0 +1,3 @@
+# Put this folder's contents into the root of a newly created Hugging Face Space
+# (choose the Docker SDK), then push the Space repository. See DEPLOY-HF.md in
+# the parent project folder for the exact steps and hosting tradeoffs.

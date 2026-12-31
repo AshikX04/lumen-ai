@@ -1,0 +1,36 @@
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+node_modules/
+**/node_modules/
+.netlify/
+.vercel/
+.tools/
+.cursor/
+
+backend/.venv/
+backend/.hf-cache/
+backend/models/
+models/
+**/__pycache__/
+**/.pytest_cache/
+
+*.gguf
+*.log
+vercel_out.txt
+deploy_out.txt
+.node.zip
+
+run-vercel.bat
+Deploy to Netlify.bat
+Deploy to Vercel.bat
+deploy.bat
+deploy.mjs
+deploy.ps1
+netlify-deploy.mjs
+vercel-deploy.mjs
+.env*
